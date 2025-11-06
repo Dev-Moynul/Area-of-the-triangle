@@ -1,3 +1,3 @@
-def rectangle_area(lend,height):
-    return (1/2)*lend*height
-print(rectangle_area(10,5))
+def area_of_the_triangle(lend,height):
+    return 0.5*lend*height
+print (area_of_the_triangle(20,8))
